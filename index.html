@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latitude Longitude Distance Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Latitude Longitude Distance Calculator</h1>
+        <p>Calculate the distance between two points on Earth's surface given their latitude/longitude coordinates.</p>
+    </header>
+
+    <section class="calculator">
+        <div class="coordinates">
+            <div>
+                <label for="lat1">Point A Latitude:</label>
+                <input type="number" id="lat1" placeholder="Latitude in degrees" step="any">
+            </div>
+            <div>
+                <label for="lon1">Point A Longitude:</label>
+                <input type="number" id="lon1" placeholder="Longitude in degrees" step="any">
+            </div>
+        </div>
+
+        <div class="coordinates">
+            <div>
+                <label for="lat2">Point B Latitude:</label>
+                <input type="number" id="lat2" placeholder="Latitude in degrees" step="any">
+            </div>
+            <div>
+                <label for="lon2">Point B Longitude:</label>
+                <input type="number" id="lon2" placeholder="Longitude in degrees" step="any">
+            </div>
+        </div>
+
+        <button onclick="calculateDistance()">Calculate Distance</button>
+        <h2>Distance: <span id="distance">0</span> miles</h2>
+    </section>
+
+    <footer>
+        <p>Created by Your Name | 2024</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
